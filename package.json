@@ -29,7 +29,7 @@
 		"@actions/core": "^3.0.1",
 		"@actions/exec": "^3.0.0",
 		"@actions/github": "^9.1.1",
-		"undici": "^8.10.2"
+		"undici": "^8.12.3"
 	},
 	"devDependencies": {
 		"@types/node": "^26.5.0",
