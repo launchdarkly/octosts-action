@@ -29,12 +29,12 @@
 		"@actions/core": "^3.0.1",
 		"@actions/exec": "^3.0.0",
 		"@actions/github": "^9.1.1",
-		"undici": "^8.10.2"
+		"undici": "^8.12.3"
 	},
 	"devDependencies": {
 		"@types/node": "^26.5.0",
 		"@vercel/ncc": "^0.45.0",
-		"concurrently": "^10.0.5",
+		"concurrently": "^10.0.6",
 		"oxfmt": "^0.67.0",
 		"oxlint": "^1.82.0",
 		"typescript": "^6.0.3"
